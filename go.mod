@@ -1,6 +1,6 @@
 module github.com/redhat-best-practices-for-k8s/perfdive
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/sebrandon1/jiracrawler v0.0.28
